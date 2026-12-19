@@ -11,5 +11,5 @@ elif marks >= 60:
 else:
     grade = "Fail"
 
-print("Student:", name)
+print("Student Name:", name)
 print("Grade:", grade)
